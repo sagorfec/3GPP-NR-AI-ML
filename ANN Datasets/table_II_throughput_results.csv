@@ -1,0 +1,6 @@
+Model,RMSE_Mbps,MAE_Mbps,R2_test,Train_s,Infer_ms
+Linear Regression,405.983,273.59,0.3345,0.0,0.0
+Polynomial (deg 2),333.108,224.275,0.552,0.0,0.0
+SVR (RBF),352.611,180.624,0.498,0.32,0.063
+Decision Tree,23.819,14.13,0.9977,0.01,0.0
+ANN (MLP),20.151,13.945,0.9984,12.66,0.002

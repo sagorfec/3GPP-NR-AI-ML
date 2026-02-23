@@ -1,0 +1,6 @@
+Model,MSE_dB2,R2_test
+Linear Regression,0.0,1.0
+Polynomial (deg 2),0.0,1.0
+SVR (RBF),0.0053,1.0
+Decision Tree,0.0199,1.0
+ANN (MLP),0.0035,1.0
